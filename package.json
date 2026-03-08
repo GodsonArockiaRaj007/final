@@ -1,0 +1,10 @@
+{
+  "name": "tamil-voice-app-root",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "cd TamilVoiceApp && npm start",
+    "android": "cd TamilVoiceApp && npm run android",
+    "web": "cd TamilVoiceApp && npm run web"
+  }
+}
